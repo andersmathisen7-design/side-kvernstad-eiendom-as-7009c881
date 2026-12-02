@@ -1,0 +1,25 @@
+{
+  "name": "Kvernstad Eiendom AS",
+  "short_name": "Kvernstad",
+  "description": "Kvernstad Eiendom AS i Maura tar reparasjon og vedlikehold av bil og andre motorvogner. Ta kontakt og fortell hva kjøretøyet trenger.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c2410c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

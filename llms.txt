@@ -1,0 +1,15 @@
+# Kvernstad Eiendom AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Maura
+- E-post: post@kvernstadsandem.no
+- Telefon: 63 99 90 99
+
+## Tjenester
+
+- Reparasjon: Noe som ikke virker som det skal? Vi ser på feilen og avtaler reparasjonen med deg.
+- Vedlikehold: Jevnlig vedlikehold som holder kjøretøyet i god stand i hverdagen.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
